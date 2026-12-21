@@ -1,13 +1,35 @@
 {
-  "name": "robotix",
+  "name": "robotix-studio",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Interactive coding trainer with classic sensor tasks and Free Flight mode",
+  "main": "main.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "electron .",
+    "dist": "electron-builder --win"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs"
+  "author": "shakhanovillia-oss",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^41.0.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.robotix.studio",
+    "productName": "Robotix Studio",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "index.html",
+      "styles.css",
+      "app.js",
+      "engine.js",
+      "levels.js",
+      "package.json"
+    ],
+    "win": {
+      "target": "portable"
+    }
+  }
 }
