@@ -4,6 +4,14 @@ An interactive coding trainer for learning loops, conditions, sensors, and coord
 
 The user interface and tasks inside the app are available in **English (`EN`)**, **German (`DE`)**, and **Russian (`RU`)**.
 
+## Screenshots
+
+<img width="1905" height="1020" alt="image" src="https://github.com/user-attachments/assets/54440682-c260-447b-88f0-b800687d00bc" />
+
+<img width="1907" height="1016" alt="image" src="https://github.com/user-attachments/assets/324e7b66-7a33-4e46-ac62-cef03f7c5e18" />
+
+
+
 ## Features
 
 - **18 built-in tasks:**
@@ -20,8 +28,10 @@ The user interface and tasks inside the app are available in **English (`EN`)**,
 Open the live web version via GitHub Pages:
 **https://shakhanovillia-oss.github.io/robotix-studio/**
 
-### 2. Run on Windows (`.exe`)
-Download the portable executable from the **[Releases](https://github.com/shakhanovillia-oss/robotix-studio/releases/latest)** page and launch it directly (no installer required).
+### 2. Run on Windows (`.zip` archive)
+Go to **[Releases](https://github.com/shakhanovillia-oss/robotix-studio/releases/latest)**, download `Robotix-Studio-1.0.0-win-x64.zip`, **extract all files** into a folder, and launch `Robotix Studio.exe` (no installer required).
+
+*Note: Windows SmartScreen may show a warning on first launch ("More info" → "Run anyway").*
 
 ### 3. Run Locally from Source
 ```bash
@@ -35,4 +45,4 @@ npm start
 npm run dist
 ```
 
-The standalone `.exe` file will be generated in the `dist/` folder.
+The built Windows files will be generated in the `dist/` folder.
